@@ -23,8 +23,30 @@
   <meta name="twitter:image" content="https://ryudmc.github.io/Producto_Comunicativo_GTA6/assets/og-image.png">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1020'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-size='34' font-weight='900' text-anchor='middle' fill='%23FF2E88'%3ED%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () { document.documentElement.classList.add("boot-done"); }, 4500);
+    window.setTimeout(function () {
+      if (!document.documentElement.classList.contains("boot-done")) {
+        var b = document.getElementById("boot");
+        if (b && b.parentNode) b.parentNode.removeChild(b);
+      }
+    }, 7000);
+  </script>
 </head>
 <body>
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-grid"></div>
+    <div class="boot-inner">
+      <p class="boot-mark">Del ruido al dato</p>
+      <p class="boot-title">El pulso<br>del hype</p>
+      <div class="boot-meter"><span id="boot-fill"></span></div>
+      <div class="boot-row"><span id="boot-status">Leyendo la tabla canónica…</span><span id="boot-pct">0 %</span></div>
+      <p class="boot-tip" id="boot-tip">Cada cifra necesita fuente, fecha y límite.</p>
+      <p class="boot-cut">Corte 27/11/2026 · 17 afirmaciones · datos públicos</p>
+    </div>
+  </div>
+
   <a class="skip" href="#main">Saltar al contenido</a>
 
   <header class="hero" id="top">
@@ -45,27 +67,27 @@
 
   <main id="main">
     <section class="kpis wrap" aria-label="Cifras principales">
-      <a class="kpi" href="#claim-4">
+      <a class="kpi" href="#claim-4" aria-label="32,5 millones de unidades pre-lanzamiento. Fuente Take-Two 8-K, 20/11/26.">
         <span class="kpi-status"><span class="dot dot-oficial"></span>Oficial</span>
-        <strong>32,5 M</strong>
+        <strong data-count="32.5" data-decimals="1" data-suffix=" M">32,5 M</strong>
         <span class="kpi-label">unidades pre-lanzamiento</span>
         <span class="kpi-source">Take-Two 8-K · 20/11/26</span>
       </a>
-      <a class="kpi" href="#claim-3">
+      <a class="kpi" href="#claim-3" aria-label="3,79 mil millones de dólares en ventas minoristas del día 1. Estimación de Take-Two, 20/11/26.">
         <span class="kpi-status"><span class="dot dot-oficial"></span>Oficial · estimación</span>
-        <strong>US$3,79 B</strong>
+        <strong data-count="3.79" data-decimals="2" data-prefix="US$" data-suffix=" B">US$3,79 B</strong>
         <span class="kpi-label">ventas minoristas del día 1</span>
         <span class="kpi-source">Take-Two 8-K · 20/11/26</span>
       </a>
-      <a class="kpi" href="#claim-5">
+      <a class="kpi" href="#claim-5" aria-label="Más de 39 millones de jugadores únicos en PS5. Fuente Sony, 23/11/26.">
         <span class="kpi-status"><span class="dot dot-oficial"></span>Oficial</span>
-        <strong>+39 M</strong>
+        <strong data-count="39" data-decimals="0" data-prefix="+" data-suffix=" M">+39 M</strong>
         <span class="kpi-label">jugadores únicos en PS5</span>
         <span class="kpi-source">Sony · 23/11/26</span>
       </a>
-      <a class="kpi" href="#claim-11">
+      <a class="kpi" href="#claim-11" aria-label="750.227 pageviews en inglés, pico del 19 de noviembre. Fuente Wikimedia.">
         <span class="kpi-status"><span class="dot dot-oficial"></span>Plataforma</span>
-        <strong>750.227</strong>
+        <strong data-count="750227" data-decimals="0">750.227</strong>
         <span class="kpi-label">pico de pageviews EN</span>
         <span class="kpi-source">Wikimedia · 19/11/26</span>
       </a>
@@ -78,13 +100,16 @@
             <p class="eyebrow">Atención</p>
             <h2>Wikipedia</h2>
           </div>
-          <div class="segmented" role="group" aria-label="Ventana de tiempo">
-            <button class="seg is-active" type="button" data-window="all">Desde 2023</button>
-            <button class="seg" type="button" data-window="30">Últimos 30 días</button>
+          <div class="card-tools">
+            <span class="pulse-badge is-idle" id="pulse-badge"><span class="pulse-dot" aria-hidden="true"></span><span id="pulse-label">Pulso Wikipedia</span></span>
+            <div class="segmented" role="group" aria-label="Ventana de tiempo">
+              <button class="seg is-active" type="button" data-window="all">Desde 2023</button>
+              <button class="seg" type="button" data-window="30">Últimos 30 días</button>
+            </div>
           </div>
         </div>
-        <p class="chart-dek">Pageviews diarios de “Grand Theft Auto VI” en inglés y español. Tres olas: Tráiler 1, Tráiler 2 y lanzamiento.</p>
-        <div id="wiki-chart" class="chart" role="group" tabindex="0" aria-describedby="wiki-readout" aria-label="Gráfico de pageviews de Wikipedia en inglés y español. En inglés, el pico es 750.227 el 19 de noviembre de 2026; en español, 34.240 el mismo día. Usá las flechas del teclado para recorrer la serie."></div>
+        <p class="chart-dek">Skyline de pageviews de “Grand Theft Auto VI” en inglés y español. Cada edificio es el máximo diario de un mes (o de un día en la ventana de 30); la ola neón sigue la serie diaria: Tráiler 1, Tráiler 2 y lanzamiento.</p>
+        <div id="wiki-chart" class="chart chart-sky" role="group" tabindex="0" aria-describedby="wiki-readout" aria-label="Skyline de pageviews de Wikipedia en inglés y español. En inglés, el pico es 750.227 el 19 de noviembre de 2026; en español, 34.240 el mismo día. Usá las flechas del teclado para recorrer la serie."></div>
         <p id="wiki-readout" class="chart-readout" aria-live="polite">Recorré la serie con el mouse o con las flechas.</p>
         <div id="wiki-waves" class="wave-notes" aria-label="Valores de las tres olas"></div>
         <details class="data-table">
@@ -92,6 +117,7 @@
           <div id="wiki-table"></div>
         </details>
         <p class="source">Fuente: Wikimedia Pageviews API · consultado 27/11/2026 (serie hasta 26/11). Pageviews = atención, no intención de compra.</p>
+        <p class="pulse-note" id="pulse-note">Consultando el pulso de Wikipedia…</p>
       </article>
 
       <article class="card chart-card" id="youtube">
@@ -101,14 +127,35 @@
             <h2>Vistas de los tráilers</h2>
           </div>
         </div>
-        <p class="chart-dek">Cinco videos oficiales. Snapshot de YouTube al 27/11/2026.</p>
-        <div id="youtube-chart" class="bars" aria-label="Barras de vistas de los cinco videos oficiales. El Tráiler 1 lidera con 311.700.487 vistas."></div>
+        <p class="chart-dek">Cinco videos oficiales. Ecualizador de vistas al 27/11/2026; una barra por video.</p>
+        <div id="youtube-chart" class="eq" role="group" aria-label="Ecualizador de vistas de los cinco videos oficiales. El Tráiler 1 lidera con 311.700.487 vistas."></div>
         <details class="data-table">
           <summary>Ver datos en tabla</summary>
           <div id="youtube-table"></div>
         </details>
         <p class="source">Fuente: YouTube, canales oficiales de Rockstar Games y Rockstar Games España · 27/11/2026. Vistas ≠ espectadores únicos ≠ ventas.</p>
         <p class="chart-total" id="yt-total"></p>
+      </article>
+    </section>
+
+    <section class="wrap route-section" id="ttwo">
+      <article class="card chart-card route-card">
+        <div class="card-head">
+          <div>
+            <p class="eyebrow">Mercado</p>
+            <h2>La ruta de TTWO</h2>
+          </div>
+          <span class="route-tag">Sin causalidad</span>
+        </div>
+        <p class="chart-dek">Cierre diario de Take-Two entre el 18/09 y el 27/11/2026. Un auto recorre la línea como metáfora visual: la cotización responde a muchos factores y no prueba que el lanzamiento causara el movimiento.</p>
+        <div id="ttwo-chart" class="route" role="group" tabindex="0" aria-describedby="ttwo-readout" aria-label="Ruta de la cotización de Take-Two: 50 cierres entre el 18 de septiembre y el 27 de noviembre de 2026. Máximo 231,31 el 11 de noviembre; mínimo 190,17 el 30 de octubre; último cierre 230,22. Usá las flechas del teclado para recorrer la serie."></div>
+        <p id="ttwo-readout" class="chart-readout" aria-live="polite">Recorré la ruta con el mouse o con las flechas.</p>
+        <div id="ttwo-stats" class="route-stats"></div>
+        <details class="data-table">
+          <summary>Ver datos en tabla</summary>
+          <div id="ttwo-table"></div>
+        </details>
+        <p class="source">Fuente: StockAnalysis, historial de TTWO · consultado 27/11/2026. Cierres; el 25/11 se corrigió de 225,63 (intradía) a 227,34. Sin relación causal con el lanzamiento.</p>
       </article>
     </section>
 
@@ -181,7 +228,7 @@
         </div>
         <div class="method-grid">
           <div class="method-body">
-            <p>Este dashboard reúne cifras públicas sobre el lanzamiento de GTA 6. El corte es el 25 de noviembre de 2026. No es una auditoría financiera ni un ranking de calidad: es un verificador. Cada afirmación tiene fuente, fecha y un límite explícito; si no lo tiene, no entra.</p>
+            <p>Este dashboard reúne cifras públicas sobre el lanzamiento de GTA 6. El corte es el 27 de noviembre de 2026. No es una auditoría financiera ni un ranking de calidad: es un verificador. Cada afirmación tiene fuente, fecha y un límite explícito; si no lo tiene, no entra.</p>
             <p><strong>Tres cosas que no son lo mismo.</strong> Una unidad vendida es una transacción; un jugador único es una persona que abrió el juego al menos una vez; y el ingreso es dinero reconocido contablemente. Take-Two informó 32,5 millones de unidades pre-lanzamiento y US$3.790 millones en ventas minoristas del día 1. Lo primero no son ventas totales ni jugadores activos; lo segundo es una estimación de la compañía al cierre del 19 de noviembre, no ingreso auditado. Sony informó más de 39 millones de jugadores únicos en PS5 y 683 millones de horas jugadas entre el 19 y el 22 de noviembre. Ese dato es de plataforma: no incluye Xbox ni PC, y no equivale a ventas.</p>
             <p><strong>El semáforo.</strong> Verde: fuente primaria o plataforma (Rockstar, Take-Two/SEC, Sony/SIE, YouTube, Wikimedia). Se puede afirmar, con fecha y límite. Amarillo: fuente secundaria reputada o agregador (Polygon, Metacritic, StockAnalysis). Se cita al medio; no reemplaza a la primaria. Naranja: estimación de terceros (Niko, DFC, Newzoo, Alinea). Se publica solo como estimación, nunca como venta auditada. Gris: no hay dato. Rojo: rumor o filtración; no se usa ni se amplifica.</p>
             <p><strong>Por qué no usamos filtraciones.</strong> Un leak puede ser falso, viejo o manipulado, y no se puede verificar con una fuente responsable. La regla es simple: si no se puede rastrear hasta una fuente pública con fecha, no es evidencia. Esto no significa que todo lo oficial sea verdad: significa que sabemos quién lo dijo y cuándo.</p>
@@ -213,7 +260,8 @@
     <div class="wrap footer-inner">
       <div>
         <p class="footer-mark">DEL RUIDO AL DATO · GTA 6</p>
-        <p class="footer-note">Corte 27/11/2026 · versión 1.1 (27/11/2026). Sin cookies. Sin tracking. Hecho para la comunidad gamer hispanohablante.</p>
+        <p class="footer-note">Corte 27/11/2026 · versión 1.2 (27/11/2026). Sin cookies. Sin tracking. Hecho para la comunidad gamer hispanohablante.</p>
+        <p class="footer-note">Pulso de Wikipedia con caché de 15 min. Si la API falla, se muestra el snapshot del corte.</p>
       </div>
       <div class="footer-links">
         <a href="data/claims.json">claims.json</a>

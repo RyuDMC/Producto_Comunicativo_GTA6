@@ -2,6 +2,7 @@
   {
     "id": "QdBZY2fkU-0",
     "title": "Grand Theft Auto VI Trailer 1",
+    "short": "Tráiler 1",
     "channel": "Rockstar Games",
     "published": "20231204",
     "duration_s": 90,
@@ -12,6 +13,7 @@
   {
     "id": "VQRLujxTm3c",
     "title": "Grand Theft Auto VI Trailer 2",
+    "short": "Tráiler 2",
     "channel": "Rockstar Games",
     "published": "20250506",
     "duration_s": 167,
@@ -22,6 +24,7 @@
   {
     "id": "rz1B4B2yBZY",
     "title": "Grand Theft Auto VI Launch Trailer",
+    "short": "Launch EN",
     "channel": "Rockstar Games",
     "published": "20261015",
     "duration_s": 90,
@@ -32,6 +35,7 @@
   {
     "id": "_yl5ELcmugI",
     "title": "Grand Theft Auto VI: Out Now",
+    "short": "Out Now",
     "channel": "Rockstar Games",
     "published": "20261110",
     "duration_s": 30,
@@ -42,6 +46,7 @@
   {
     "id": "N6f30RVHOVw",
     "title": "Grand Theft Auto VI - Tráiler de lanzamiento",
+    "short": "Launch ES",
     "channel": "Rockstar Games España",
     "published": "20261015",
     "duration_s": 90,

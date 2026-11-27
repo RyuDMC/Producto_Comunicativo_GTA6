@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #0B1020;
+    color: #F8FAFC;
+    font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+    position: relative;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 500px at 82% 18%, rgba(255,46,136,.28), transparent 60%),
+      radial-gradient(800px 500px at 12% 92%, rgba(34,211,238,.22), transparent 65%),
+      linear-gradient(135deg, #0B1020 0%, #111827 52%, #1a1030 100%);
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(148,163,184,.10) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148,163,184,.10) 1px, transparent 1px);
+    background-size: 54px 54px;
+    mask-image: radial-gradient(120% 110% at 50% 40%, #000 35%, transparent 85%);
+  }
+  .scan {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, transparent 1px 4px);
+  }
+  .wrap { position: relative; padding: 42px 54px 32px; height: 100%; display: flex; flex-direction: column; }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: #cbd5e1; }
+  .top .cut { letter-spacing: .12em; color: #e2e8f0; }
+  h1 { margin: 34px 0 0; font-size: 92px; line-height: .84; letter-spacing: -.055em; font-weight: 900; max-width: 780px; }
+  h1 span { color: #FF2E88; }
+  .dek { margin: 18px 0 0; font-size: 21px; line-height: 1.35; color: #cbd5e1; max-width: 720px; }
+  .kpis { margin-top: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .kpi { border: 1px solid rgba(148,163,184,.28); border-top: 4px solid #22C55E; border-radius: 12px; padding: 18px 16px 14px; background: rgba(15,23,42,.78); }
+  .kpi:nth-child(2) { border-top-color: #FF2E88; }
+  .kpi:nth-child(3) { border-top-color: #FACC15; }
+  .kpi:nth-child(4) { border-top-color: #22D3EE; }
+  .num { font-size: 42px; line-height: 1; font-weight: 900; letter-spacing: -.045em; }
+  .lab { margin-top: 8px; font-size: 13px; color: #cbd5e1; line-height: 1.25; }
+  .foot { margin-top: 16px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: #94a3b8; letter-spacing: .02em; }
+  .foot b { color: #e2e8f0; letter-spacing: .08em; text-transform: uppercase; font-size: 10px; }
+</style>
+</head>
+<body>
+  <div class="bg"></div><div class="grid"></div><div class="scan"></div>
+  <div class="wrap">
+    <div class="top"><span>Del ruido al dato</span><span class="cut">Corte 27/11/2026 · 17 afirmaciones</span></div>
+    <h1>El pulso<br>del hype<span>.</span></h1>
+    <p class="dek">GTA 6 en datos públicos. Cada cifra con fuente, fecha y límite.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="num">32,5 M</div><div class="lab">unidades pre-lanzamiento</div></div>
+      <div class="kpi"><div class="num">US$3,79 B</div><div class="lab">ventas minoristas del día 1</div></div>
+      <div class="kpi"><div class="num">99/100</div><div class="lab">Metacritic · 161 reseñas</div></div>
+      <div class="kpi"><div class="num">750.227</div><div class="lab">pico de pageviews EN</div></div>
+    </div>
+    <div class="foot"><span>Wikipedia · YouTube · Take-Two · Sony · Metacritic</span><b>Datos públicos · sin humo</b></div>
+  </div>
+</body>
+</html>

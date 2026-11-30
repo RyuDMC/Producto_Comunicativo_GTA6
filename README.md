@@ -1,6 +1,6 @@
 # El pulso del hype — dashboard
 
-Verificador de cifras de GTA 6 para la comunidad hispanohablante. Sitio estático, sin cookies ni tracking, con **17 afirmaciones** y **corte al 27/11/2026**.
+Verificador de cifras de GTA 6 para la comunidad hispanohablante. Sitio estático con Google Tag Manager (medición agregada, sin cookies publicitarias), **17 afirmaciones** y **corte al 27/11/2026**.
 
 Cada fila tiene valor, estado (semáforo), fuente, fecha de consulta y una frase explícita sobre **qué no prueba**.
 

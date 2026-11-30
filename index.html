@@ -23,6 +23,20 @@
   <meta name="twitter:image" content="https://ryudmc.github.io/Producto_Comunicativo_GTA6/assets/og-image.png">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1020'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-size='34' font-weight='900' text-anchor='middle' fill='%23FF2E88'%3ED%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-KVPLWQWJ");
+  </script>
+  <!-- End Google Tag Manager -->
   <script>
     document.documentElement.classList.add("js");
     window.setTimeout(function () { document.documentElement.classList.add("boot-done"); }, 4500);
@@ -35,6 +49,9 @@
   </script>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVPLWQWJ" height="0" width="0" style="display:none;visibility:hidden" aria-hidden="true"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <div class="boot" id="boot" aria-hidden="true">
     <div class="boot-grid"></div>
     <div class="boot-inner">
@@ -236,6 +253,7 @@
             <p><strong>Cómo actualizar.</strong> Solo se agrega una afirmación si tiene fuente, fecha y enlace. Si una fuente cambia, se conserva la versión consultada y se registra la fecha. Una estimación sigue siendo naranja aunque la repitan diez medios. Las correcciones se anotan en el historial. El corte visible es la fecha de la última actualización; no se borran datos viejos sin dejar rastro.</p>
             <p><strong>Cómo corregir.</strong> Si encontrás un error, citá la fila, la fuente y la fecha. Se verifica contra la fuente original; si se confirma, se corrige la fila y se anota en el changelog. No se borra: se marca como reemplazada.</p>
             <p><strong>Límites.</strong> Los pageviews pueden incluir tráfico automatizado o curiosidad; las vistas de YouTube no son personas únicas; Metacritic es un agregador que cambia; la cotización de TTWO responde a muchos factores y no prueba causalidad. Este dashboard ayuda a citar mejor, no a tener la última palabra.</p>
+            <p id="privacidad"><strong>Privacidad y medición.</strong> Este sitio usa Google Tag Manager para contar visitas y clics agregados. No se crean perfiles de usuario, no se usa publicidad ni remarketing y no se cruzan datos con otras fuentes. Podés bloquear la medición con un bloqueador de contenido o con la extensión “Google Analytics Opt-out Browser Add-on”. Si querés que el sitio no cargue ningún script, escribime y lo saco.</p>
           </div>
           <aside class="legend" aria-label="Semáforo de evidencia">
             <h3>Semáforo</h3>
@@ -260,8 +278,9 @@
     <div class="wrap footer-inner">
       <div>
         <p class="footer-mark">DEL RUIDO AL DATO · GTA 6</p>
-        <p class="footer-note">Corte 27/11/2026 · versión 1.2 (27/11/2026). Sin cookies. Sin tracking. Hecho para la comunidad gamer hispanohablante.</p>
+        <p class="footer-note">Corte 27/11/2026 · versión 1.3 (30/11/2026). Sin cookies publicitarias. Usa Google Tag Manager para medición agregada; no crea perfiles ni usa publicidad. Hecho para la comunidad gamer hispanohablante.</p>
         <p class="footer-note">Pulso de Wikipedia con caché de 15 min. Si la API falla, se muestra el snapshot del corte.</p>
+        <p class="footer-note"><a href="#privacidad">Privacidad y medición</a></p>
       </div>
       <div class="footer-links">
         <a href="data/claims.json">claims.json</a>
